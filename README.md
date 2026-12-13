@@ -14,7 +14,7 @@ I can't stop questioning how things are done. This account is where that ends up
 
 ### Start here
 
-- [**stanford2010-py**](https://github.com/n1c0la5-lab/stanford2010-py): read harvester files in Python and map every felled stem
+- [**stanford2010-py**](https://github.com/n1c0la5-lab/stanford2010-py): read harvester files in Python, map every felled stem and check it against the declared plot
 - [**unheld**](https://github.com/n1c0la5-lab/unheld): an ICP canister that holds a NEAR account and signs only what its policy allows (NEAR Hackathon)
 - [**proofswap**](https://github.com/n1c0la5-lab/proofswap): research prototype for peer-to-peer XMR ⇄ ckToken swaps
 
