@@ -20,4 +20,4 @@ I can't stop questioning how things are done. This account is where that ends up
 
 ### Elsewhere
 
-[geodatahunter.eu](https://geodatahunter.eu) · [LinkedIn](https://www.linkedin.com/in/nicolas-hess-973997455) · hello@geodatahunter.eu
+[geodatahunter.eu](https://geodatahunter.eu) · [LinkedIn](https://www.linkedin.com/in/nicolas-hess-973997455)
